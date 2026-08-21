@@ -2,7 +2,7 @@ import numpy as np
 import time
 
 # parameters
-t_total = 100 # how long the simulation runs for
+t_total = 1 # how long the simulation runs for
 F = 0.0000125
 theta = 5
 gamma_m = 0.01
